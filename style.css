@@ -1,6 +1,8 @@
 .cuadro{
     width: 100px;
     height: 100px;
-    background: rebeccapurple;
+    background: rgb(26, 24, 133);
     margin: 10px;
+    border-radius: 50%;
+
 }
